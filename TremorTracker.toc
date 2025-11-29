@@ -1,0 +1,13 @@
+## Interface: 30300
+## Title: Tremor Tracker
+## SavedVariables: TremorTrackerDB
+
+Core.lua
+Localization.lua
+Utils\Messages.lua
+Utils\IconDrag.lua
+Utils\Core.lua
+Events\Handlers.lua
+Events\Events.lua
+Commands\Handlers.lua
+Commands\Commands.lua
